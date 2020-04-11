@@ -1,14 +1,16 @@
-The following is a list of all supported API methods. For more information, please see the associated Nomics documentation.
+# Currencies
+* Standard Methods
+  * [Get Currencies](#get-currencies)
+  * [Get Metadata](#get-metadata)
+  * [Get Sparkline](#get-sparkline)
+  * [Get Supplies Interval](#get-supplies-interval)
 
-* [Currencies](#currencies)
-    * get_currencies
-
-## Currencies
+## Get Currencies
 [get_currencies](https://docs.nomics.com/#operation/getCurrenciesTicker) - Price, volume, market cap, and rank for all currencies across 1 hour, 1 day, 7 day, 30 day, 365 day, and year to date intervals. Current prices are updated every 10 seconds.
 
 ```python
-# Required arguments
-nomics.Currencies.get_currencies(ids = ['BTC'])
+# No Required Arguments
+nomics.Currencies.get_currencies()
 
 # All arguments
 nomics.Currencies.get_currencies(
@@ -19,9 +21,10 @@ nomics.Currencies.get_currencies(
 )
 ```
 
+## Get Metadata
 [get_metadata](https://docs.nomics.com/#operation/getCurrencies) - The currencies endpoint returns all the currencies and their metadata that Nomics supports.
 ```python
-# Required arguments
+# No Required Arguments
 nomics.Currencies.get_metadata()
 
 # All arguments
@@ -31,6 +34,7 @@ nomics.Currencies.get_metadata(
 )
 ```
 
+## Get Sparkline
 [get_sparkline](https://docs.nomics.com/#operation/getCurrenciesSparkline) - The currencies sparkline endpoint returns prices for all currencies within a customizable time interval suitable for sparkline charts.
 
 ```python
@@ -46,6 +50,7 @@ nomics.Currencies.get_sparkline(
 )
 ```
 
+## Get Supplies Interval
 [get_supplies_interval](http://docs.nomics.com/#operation/getSuppliesInterval) - The supplies interval endpoint returns the open and close suplly information for all currencies between a customizable time interval.
 
 ```python
