@@ -11,7 +11,7 @@ Enhanced Methods
 [get_currencies](https://docs.nomics.com/#operation/getCurrenciesTicker) - Price, volume, market cap, and rank for the currencies provided across 1 hour, 1 day, 7 day, 30 day, 365 day, and year to date intervals. Current prices are updated every 10 seconds.
 
 ```python
-nomics.Currencies.get_currencies(ids = "BTC, "ETC")
+nomics.Currencies.get_currencies(ids = "BTC, ETC")
 ```
 
 ## Get Metadata
